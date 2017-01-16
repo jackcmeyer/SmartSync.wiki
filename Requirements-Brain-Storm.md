@@ -19,3 +19,6 @@ There should be a family calendar where everyone's schedules are synced and then
 ## Weather
 Get weather for house location and then any other location that they family may wish to add.
 
+## IOT
+Sync with internet of things devices... start with Chromecast?
+
