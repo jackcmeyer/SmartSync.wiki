@@ -15,3 +15,7 @@ We should be able to display the family and their current locations on the map.
 
 ## Calendar
 There should be a family calendar where everyone's schedules are synced and then there should be an individual calendar where they only are able to view their own calendar. 
+
+## Weather
+Get weather for house location and then any other location that they family may wish to add.
+
