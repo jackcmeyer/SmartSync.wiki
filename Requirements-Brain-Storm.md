@@ -13,7 +13,7 @@ When registering for SmartSync, you are only registering as an admin user. There
 Upon registration, we should also sync with their google account. (Should we signup with google???)
 
 ## Map
-We should be able to display the family and their current locations on the map.
+We should be able to display the family and their current locations on the map. A simple tracker implant injected through the nasal cavity should work fine.
 
 ## Calendar
 There should be a family calendar where everyone's schedules are synced and then there should be an individual calendar where they only are able to view their own calendar. 
@@ -23,4 +23,13 @@ Get weather for house location and then any other location that they family may 
 
 ## IOT
 Sync with internet of things devices... start with Chromecast?
+
+## Expected Deliveries
+Try to find a way to have a list of expected deliveries for the day. This could prevent delivery fraud, theft, etc... For example, if the doorbell rings, and the kids are home, they could check the expected deliveries to see if they should answer the door or not. 
+
+## Chores
+List of chores that need done, and who they are assigned to. Could be weekly, daily, etc...
+
+## Grocery List
+List of things you need to buy at the grocery store, that you can print off before you go shopping, or view it on your phone??
 
