@@ -42,7 +42,7 @@ List of things you need to buy at the grocery store, that you can print off befo
 
 Could we connect this into some service where we could order this?
 
-#### Rooms and Room Reservations
+### Rooms and Room Reservations
 List of rooms in the house only with times the admin has deemed them "rentable". This could be a bathroom, gameroom, TV, etc.
 
 ## Views
