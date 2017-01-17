@@ -27,4 +27,8 @@ It might be good to write our strengths and interests here for everyone's benefi
 ## Charlie
 
 ## Jack
-
+- Likes server side development
+- Enjoys software architecture and prefers high level thinking and setting up projects
+- Enjoying being a leader, project management, and technical writing
+- Glad that Nathan enjoys good coding styles, I shall enforce them. 
+- I hate coffee and I am fueled by Mtn Dew
