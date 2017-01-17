@@ -48,6 +48,10 @@ List of rooms in the house only with times the admin has deemed them "rentable".
 ### Family Notifications
 Notifications that get sent to either the whole family or a selected group at the click of a button
 
+### Internet Access Lockdown
+Lock down the internet for either certain users, or overall. (Kids these days).
+
+
 ## Views
 
 ### Dashboard View
