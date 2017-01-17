@@ -26,6 +26,8 @@ Get weather for house location and then any other location that they family may 
 ### IOT
 Sync with internet of things devices... start with Chromecast?
 
+It might be good to start with something simple and cheap. We could get a "smart light" at Lowe's for $10-$20 and get the app to turn it on/off on command, via timers, etc.
+
 ### Checklist
 Make abstract structure first, then create more specific implementations of it (templates maybe?) such as the following:
 
@@ -54,5 +56,6 @@ Not all of these are absolute requirements, just brainstorms. We could choose th
 - Color schemes
 - Day and Night modes (dark text on light background, and vice versa)
 - Different view configurations can be saved and loaded
-- Let the user set up a timer that switches between view configurations at a set interval.
+  - This would make it easy to set up family views and individual views. Icons or tabs at the top could let you switch between user views.
+  - Each user view could potentially have a timer that switches between view configurations at a set interval.
 - Features have "detail views" that overlay the main dashboard when the user clicks on that block.
