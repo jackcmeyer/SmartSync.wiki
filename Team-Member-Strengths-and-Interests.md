@@ -19,6 +19,7 @@ It might be good to write our strengths and interests here for everyone's benefi
 - Takes cream and sugar with his coffee, unless it's Morning Bell Roastery coffee!
 - Prefers starting early and working in small increments instead of waiting to the last minute and losing sleep to finish.
 - Wants an A in this class. I'll work damn hard for it, but as Charlie can attest, I'll make you work hard for it too! :smile: 
+- You can get an idea of some of my previous experience from [my portfolio page](http://projects.krashdev.com/)
 
 
 ## Trevor
