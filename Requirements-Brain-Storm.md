@@ -37,3 +37,17 @@ List of chores that need done, and who they are assigned to. Could be weekly, da
 
 #### Grocery List
 List of things you need to buy at the grocery store, that you can print off before you go shopping, or view it on your phone??
+
+
+## Views
+
+### Dashboard View
+
+- Must scale nicely to different screen sizes (user shouldn't have to pan or scroll)
+- A popular way of setting these up is with tiles:
+  - The screen is split into an N x M grid of "tiles"
+  - Each feature takes up one or more contiguous tiles, making a "block"
+  - Blocks can be rearranged by the user while in some sort of view-editing mode
+  - Features can have multiple block sizes, which can be chosen by the user. (e.g. The Weather feature could have a small block option taking up 1 tile and a large block option taking up 2 tiles. The larger block is able to show more information, but the smaller block takes up less screen space)
+- Possibly offer color schemes
+- Day and Night modes (dark text on light background, and vice versa)
