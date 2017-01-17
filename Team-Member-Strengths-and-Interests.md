@@ -1,0 +1,29 @@
+## Purpose
+It might be good to write our strengths and interests here for everyone's benefit. That way, when it comes time to delegate responsibility, we have a pretty good idea of who the best person is for what job.
+
+## Nate
+
+- Likes/experienced in front-end work:
+  - User Interface
+  - User Experience
+  - Graphic Design
+  - SVG manipulation
+  - Front-end web development
+- Likes/experienced in designing relational databases.
+- Some PHP and other server work, but not much.
+- Experience with using REST APIs
+- Never used or integrated IOT technology
+- A bit of a perfectionist.
+- Likes (and insists upon) clean coding standards! And good object-oriented design.
+- Strong technical writer.
+- Takes cream and sugar with his coffee, unless it's Morning Bell Roastery coffee!
+- Prefers starting early and working in small increments instead of waiting to the last minute and losing sleep to finish.
+- Wants an A in this class. I'll work damn hard for it, but as Charlie can attest, I'll make you work hard for it too! :smile: 
+
+
+## Trevor
+
+## Charlie
+
+## Jack
+
