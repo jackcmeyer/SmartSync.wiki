@@ -1,6 +1,8 @@
 # Requirements
 
 ## Overview
+Its goal is to synchronize and organize a home
+
 The idea of this application is that it would be something that would be running in a families home. 
 
 There should be two different views. The family view and the individual view. 
