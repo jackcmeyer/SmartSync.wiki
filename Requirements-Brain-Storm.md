@@ -40,6 +40,8 @@ List of chores that need done, and who they are assigned to. Could be weekly, da
 #### Grocery List
 List of things you need to buy at the grocery store, that you can print off before you go shopping, or view it on your phone??
 
+Could we connect this into some service where we could order this?
+
 
 ## Views
 
