@@ -23,6 +23,11 @@ It might be good to write our strengths and interests here for everyone's benefi
 
 
 ## Trevor
+-Likes backend/server side development
+- Has experience with java spring boot
+- Enjoys working on new things to get experience
+- Enjoys well formatted code as well
+- Thinks people who like mountain dew shouldn't be trusted
 
 ## Charlie
 
