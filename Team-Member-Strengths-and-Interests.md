@@ -29,7 +29,23 @@ It might be good to write our strengths and interests here for everyone's benefi
 - Enjoys well formatted code as well
 - Thinks people who like mountain dew shouldn't be trusted
 
-## Charlie
+## Gregory (Charlie)
+- Likes/experienced in backend development
+  - PHP
+  - ColdFusion
+  - NodeJS
+- Likes/experienced in front-end development
+- Experience designing relational databases.
+- Experience with REST API's 
+- I enjoy creating graphical things as well. Huge fan of SolidWorks, 3DS Max, Blender, Unity 3d etc...
+  - Some experience with video game programming.
+- Coffee: Black
+- OS: Mac
+- Movie: LOTR - Return of the King
+- Game: LOTR - Return of the King
+- I enjoy finding a balance between athletic and academic activities:
+  - If I am stuck in front of a computer for too long I get restless. Cure: Going on a run or playing a sport.
+  - Likewise, I require screen time to NOT lose my mind. Cure: Software with a black background and colorful text, that makes things do stuff.
 
 ## Jack
 - Likes server side development

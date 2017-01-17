@@ -31,13 +31,13 @@ It might be good to start with something simple and cheap. We could get a "smart
 ### Checklist
 Make abstract structure first, then create more specific implementations of it (templates maybe?) such as the following:
 
-#### Expected Deliveries
+### Expected Deliveries
 Try to find a way to have a list of expected deliveries for the day. This could prevent delivery fraud, theft, etc... For example, if the doorbell rings, and the kids are home, they could check the expected deliveries to see if they should answer the door or not. 
 
-#### Chores
+### Chores
 List of chores that need done, and who they are assigned to. Could be weekly, daily, etc...
 
-#### Grocery List
+### Grocery List
 List of things you need to buy at the grocery store, that you can print off before you go shopping, or view it on your phone??
 
 Could we connect this into some service where we could order this?
