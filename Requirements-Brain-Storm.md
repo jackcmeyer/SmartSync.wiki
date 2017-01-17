@@ -45,6 +45,9 @@ Could we connect this into some service where we could order this?
 ### Rooms and Room Reservations
 List of rooms in the house only with times the admin has deemed them "rentable". This could be a bathroom, gameroom, TV, etc.
 
+### Family Notifications
+Notifications that get sent to either the whole family or a selected group at the click of a button
+
 ## Views
 
 ### Dashboard View
