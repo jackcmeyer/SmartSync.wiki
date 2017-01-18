@@ -52,4 +52,6 @@ It might be good to write our strengths and interests here for everyone's benefi
 - Enjoys software architecture and prefers high level thinking and setting up projects
 - Enjoying being a leader, project management, and technical writing
 - Glad that Nathan enjoys good coding styles, I shall enforce them. 
+- NodeJS, Java (Sprint Boot), Angular1/2, Bootstrap 3/4
 - I hate coffee and I am fueled by Mtn Dew
+- Darcula IntelliJ is the best, if you use something else we can't be friends
