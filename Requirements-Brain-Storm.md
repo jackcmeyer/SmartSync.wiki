@@ -58,6 +58,7 @@ Lock down the internet for either certain users, or overall. (Kids these days).
 
 Not all of these are absolute requirements, just brainstorms. We could choose the ones we absolutely must have and make the others stretch goals.
 
+- must have a clock
 - Must scale nicely to different screen sizes (user shouldn't have to pan or scroll)
 - A popular way of setting these up is with tiles:
   - The screen is split into an N x M grid of "tiles"
