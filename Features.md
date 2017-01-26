@@ -16,5 +16,8 @@ For other family members to use the application, they will have to receive an em
 
 Account registration will take place through Google Accounts. This will allow us to sync their families Google Calendar and allow us access to their emails so we can parse them for certain information. 
 
+## Roles
+An admin user will have the functionality to be able to modify the roles of their family. A user can have two roles: admin and member. 
+
 
 # Dashboard View
