@@ -8,6 +8,10 @@
 
 # User Management
 ## Login
+Login will take place through Google Accounts. When a user logs in, it will create a new session for them. This session will be good for one year. After a user logs in, it should redirect them to inside of the application. 
+
+## Logout
+Logout will end the user's session and will redirect them to the login page. 
 
 ## Registration
 Registration is equivalent to making a new household on our system. When a user registers for an account, we will also create a new household. When a user registers for a new account, they will become the admin of the household that is created. 
