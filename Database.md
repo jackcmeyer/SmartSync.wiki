@@ -1,6 +1,11 @@
 # Tables
+Below is a collection of tables that will be used for this project. Not all of the tables listed will be identical to this, and we may have to add additional tables to complete this project. For example, I put the amazon email and password in there, but I don't know if Amazon even has an API for tracking shipments or anything.
+ 
 ## Users
 This table will keep track of the users in the system. Each user will have their own preferences, and settings. A user may be a member of multiple households. Users will have the ability to create a household, of which they will become an admin. Users cannot add themselves to a household unless one of the current household admins sends them an invitation. There will be other columns in addition to the ones below, but due to space constrictions, I could not list them all. (e.g. AmazonPassword)
+Some columns that may be needed but aren't listed include:
+* SpotifyUsername
+* SpotifyPassword
 
 | UserID | Username       | FirstName | LastName   | Phone        | Email                | AmazonEmail          |
 |--------|----------------|-----------|------------|--------------|----------------------|----------------------|
@@ -27,3 +32,5 @@ Below is an example of what the table should look like.
 | 1               | 20          | 85     | 1       |
 | 2               | 20          | 86     | 0       |
 | 3               | 19          | 85     | 1       |
+
+## 
