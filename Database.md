@@ -33,4 +33,11 @@ Below is an example of what the table should look like.
 | 2               | 20          | 86     | 0       |
 | 3               | 19          | 85     | 1       |
 
-## 
+## Chores
+This table contains a list of chores for a specific household.
+
+| ChoreID | ChoreName  | ChoreDescription        | AssigneeID | DateAssigned        | DueDate    | IsDeleted |
+|---------|------------|-------------------------|------------|---------------------|------------|-----------|
+| 1       | Clean Room | Clean your filthy room. | 11         | 10/22/2016 10:00:00 | 10/23/2016 | 0         |
+| 2       | Do Dishes  | Do the dishes           | 15         | 11/15/2016 12:00:00 | 11/15/2016 | 0         |
+| 3       | Move Out   | Get out of my house     | 99         | 01/01/2017 01:00:00 | 01/02/2017 | 1         |
