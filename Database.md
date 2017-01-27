@@ -21,6 +21,7 @@ This table will contain data for an entire household, and settings specific to t
 This is a lookup table for which users are in which household. With this setup, a user can be in multiple households, and households can contain multiple users.
 
 Below is an example of what the table should look like.
+
 | HouseholdUserID | HouseholdID | UserID | IsAdmin |
 |-----------------|-------------|--------|---------|
 | 1               | 20          | 85     | 1       |
