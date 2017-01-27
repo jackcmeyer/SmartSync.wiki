@@ -1,12 +1,12 @@
 # Tables
 ## Users
-This table will keep track of the users in the system. Each user will have their own preferences, and settings. A user may be a member of multiple households. Users will have the ability to create a household, of which they will become an admin. Users cannot add themselves to a household unless one of the current household admins sends them an invitation.
+This table will keep track of the users in the system. Each user will have their own preferences, and settings. A user may be a member of multiple households. Users will have the ability to create a household, of which they will become an admin. Users cannot add themselves to a household unless one of the current household admins sends them an invitation. There will be other columns in addition to the ones below, but due to space constrictions, I could not list them all. (e.g. AmazonPassword)
 
-| UserID | Username       | FirstName | LastName   | Phone        | Email                |
-|--------|----------------|-----------|------------|--------------|----------------------|
-| 1      | csteamengine   | Charlie   | Steenhagen | 515-555-5555 | csteen1005@gmail.com |
-| 2      | krashleviathan | Nathan    | Karasch    | 515-555-5554 | nkarasch@iastate.edu |
-| 3      | bubblefly      | Bubba     | Fly        | 515-555-5553 | bubblefly@gmail.com  |
+| UserID | Username       | FirstName | LastName   | Phone        | Email                | AmazonEmail          |
+|--------|----------------|-----------|------------|--------------|----------------------|----------------------|
+| 1      | csteamengine   | Charlie   | Steenhagen | 515-555-5555 | csteen1005@gmail.com | csteen1005@gmail.com |
+| 2      | krashleviathan | Nathan    | Karasch    | 515-555-5554 | nkarasch@iastate.edu | nkarasch@iastate.edu |
+| 3      | bubblefly      | Bubba     | Fly        | 515-555-5553 | bubblefly@gmail.com  | bubblefly@gmail.com  |
 
 ## Households
 This table will contain data for an entire household, and settings specific to that household. A household may contain multiple users, and multiple admins. 
