@@ -24,7 +24,9 @@ There should be a family calendar where everyone's schedules are synced and then
 Get weather for house location and then any other location that they family may wish to add.
 
 ### IOT
-Sync with internet of things devices... start with Chromecast?
+Sync with Internet Of Things devices... start with Chromecast?
+
+find a way to manage music per room even if simulated
 
 It might be good to start with something simple and cheap. We could get a "smart light" at Lowe's for $10-$20 and get the app to turn it on/off on command, via timers, etc.
 
